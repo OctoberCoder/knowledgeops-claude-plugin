@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "knowledgeops-cloud": {
+      "type": "http",
+      "url": "https://knowledgeops-app.vercel.app/api/mcp"
+    },
+    "knowledgeops-local": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@knowledgeops/cli", "mcp", "--path", "${KB_PATH}"]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Your Name",
+  "kbPath": "/path/to/cloned/kb/repo",
+  "cloud": {
+    "apiKey": "ko_your_api_key_here",
+    "kbId": "your-repo-id"
+  },
+  "defaultProvider": "azure-ai-search",
+  "defaultBranch": "main"
+}
