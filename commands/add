@@ -1,0 +1,21 @@
+# /knowledgeops:add
+
+Add a new document to the KB.
+
+## Usage
+
+/knowledgeops:add <path>
+
+If content is provided in the message, uses it directly. Otherwise prompts for content or reads from attached file.
+
+## Examples
+
+/knowledgeops:add engineering/deployment.md
+→ Pastes or writes the deployment docs
+
+/knowledgeops:add product/roadmap.md
+→ Prompts for roadmap content
+
+## Behavior
+
+Same flow as the add-document skill. Validates path, checks for duplicates, writes via `kb_write` or local file, and commits.

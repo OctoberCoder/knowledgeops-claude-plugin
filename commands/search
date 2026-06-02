@@ -1,0 +1,17 @@
+# /knowledgeops:search
+
+Quick KB search with top results and citations.
+
+## Usage
+
+/knowledgeops:search <query>
+
+## Examples
+
+/knowledgeops:search deployment process
+/knowledgeops:search API authentication methods
+/knowledgeops:search Q2 revenue numbers
+
+## Behavior
+
+Executes `kb_search` with the query, limit=5, reads top 3 results with `kb_read`, synthesizes answer with citations. Same flow as the search-kb skill.

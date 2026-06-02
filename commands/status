@@ -1,0 +1,11 @@
+# /knowledgeops:status
+
+One-shot KB health and recent changes summary.
+
+## Usage
+
+/knowledgeops:status
+
+## Behavior
+
+Calls `kb_status` for current state, calls `kb_changed` for recent changes, formats as a summary table. Same output format as the review-history skill.
