@@ -1,0 +1,8 @@
+{
+  "name": "knowledgeops",
+  "version": "1.0.0",
+  "description": "Manage Git-native knowledge bases for production RAG. Search, write, sync, and review changes across version-controlled KBs connected to Azure AI Search or any provider.",
+  "author": {
+    "name": "KnowledgeOps"
+  }
+}
